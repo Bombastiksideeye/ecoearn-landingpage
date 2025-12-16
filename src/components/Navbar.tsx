@@ -46,11 +46,11 @@ export function Navbar() {
                     </Link>
                 </nav>
 
-                <div className="flex items-center gap-4">
+                {/* <div className="flex items-center gap-4">
                     <Button variant="primary" size="sm" onClick={() => document.getElementById('download')?.scrollIntoView({ behavior: 'smooth' })}>
                         Download App
                     </Button>
-                </div>
+                </div> */}
             </div>
         </header>
     );
